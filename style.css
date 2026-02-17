@@ -1,0 +1,12 @@
+fieldset
+{
+    background-color: skyblue;
+    width: 200px;
+    margin: 30px;
+    padding: 40px;
+    text-align: center;
+}
+p{
+    font-size: 30px;
+    color: green;
+}
